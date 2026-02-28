@@ -1,0 +1,10 @@
+{
+    "IP Escaneada": "192.168.1.1",
+    "Puertos Escaneados": "1 - 10000",
+    "Puertos Abiertos": [
+        53,
+        80,
+        443
+    ],
+    "Total de Puertos Abiertos": 3
+}
